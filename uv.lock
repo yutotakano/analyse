@@ -11,11 +11,15 @@ name = "analyse"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "browserexport" },
     { name = "hpi", extra = ["optional"] },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "hpi", extras = ["optional"], specifier = ">=0.7.20250911" }]
+requires-dist = [
+    { name = "browserexport", specifier = ">=0.4.4" },
+    { name = "hpi", extras = ["optional"], specifier = ">=0.7.20250911" },
+]
 
 [[package]]
 name = "ansicon"
@@ -77,6 +81,21 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/ef/48/27ed9ee1a574c96453a20f2024d385ec4c33ffeef180faab744c666e7dcd/blessed-1.42.0.tar.gz", hash = "sha256:34b460b77562ed21f807cfd7c527b983b0cc300c98810c8076f283b7bcd45ba7", size = 14025805, upload-time = "2026-05-20T16:03:18.293Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d2/46/c41f906f2488e14ab65ac77101f9511779fb28c653484bd79ac13f2f21ee/blessed-1.42.0-py3-none-any.whl", hash = "sha256:f96c4a6dc664b48e0b832fa732acc16df67abd30f0ec35babf99025982f21852", size = 129863, upload-time = "2026-05-20T16:03:15.622Z" },
+]
+
+[[package]]
+name = "browserexport"
+version = "0.4.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "click" },
+    { name = "kompress" },
+    { name = "logzero" },
+    { name = "sqlite-backup" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ec/47/3c8db52f2c875090c85fb47713134e260caa04900aaf6f0959c22caf9f52/browserexport-0.4.4.tar.gz", hash = "sha256:f149f30d855901a5202531a8f53fc9c77dd10526baa361b7b6bf6392f208918e", size = 33000, upload-time = "2026-01-17T03:19:10.165Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/20/2c/8a561866047082604b804fdc12f901c27099582284883e06d736dd5163a3/browserexport-0.4.4-py3-none-any.whl", hash = "sha256:43e6d5e0788a578b3b2814770958d5289dce9a99d9663c9e8a42f33197a49795", size = 35269, upload-time = "2026-01-17T03:19:08.767Z" },
 ]
 
 [[package]]
@@ -296,6 +315,18 @@ wheels = [
 ]
 
 [[package]]
+name = "logzero"
+version = "1.7.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/bc/9a/018883ee64df0900bde1ac314868f81d12cbc450e51b216ab55e6e4dfc7d/logzero-1.7.0.tar.gz", hash = "sha256:7f73ddd3ae393457236f081ffebd044a3aa2e423a47ae6ddb5179ab90d0ad082", size = 577803, upload-time = "2021-03-17T11:24:21.059Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b3/68/aa714515d65090fcbcc9a1f3debd5a644b14aad11e59238f42f00bd4b298/logzero-1.7.0-py2.py3-none-any.whl", hash = "sha256:23eb1f717a2736f9ab91ca0d43160fd2c996ad49ae6bad34652d47aba908769d", size = 16162, upload-time = "2021-03-17T11:24:19.849Z" },
+]
+
+[[package]]
 name = "more-itertools"
 version = "11.0.2"
 source = { registry = "https://pypi.org/simple" }
@@ -470,6 +501,19 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/e5/c3/c80fcdb41905a2df650c2a3e0337198b6848876e63d66fe9188ef9003d24/sqlalchemy-2.0.49-cp314-cp314t-win32.whl", hash = "sha256:6270d717b11c5476b0cbb21eedc8d4dbb7d1a956fd6c15a23e96f197a6193158", size = 2149151, upload-time = "2026-04-03T17:02:07.281Z" },
     { url = "https://files.pythonhosted.org/packages/05/52/9f1a62feab6ed368aff068524ff414f26a6daebc7361861035ae00b05530/sqlalchemy-2.0.49-cp314-cp314t-win_amd64.whl", hash = "sha256:275424295f4256fd301744b8f335cff367825d270f155d522b30c7bf49903ee7", size = 2184178, upload-time = "2026-04-03T17:02:08.623Z" },
     { url = "https://files.pythonhosted.org/packages/e5/30/8519fdde58a7bdf155b714359791ad1dc018b47d60269d5d160d311fdc36/sqlalchemy-2.0.49-py3-none-any.whl", hash = "sha256:ec44cfa7ef1a728e88ad41674de50f6db8cfdb3e2af84af86e0041aaf02d43d0", size = 1942158, upload-time = "2026-04-03T16:53:44.135Z" },
+]
+
+[[package]]
+name = "sqlite-backup"
+version = "0.1.8"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "click" },
+    { name = "logzero" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/8e/c2/108c65fe5abe42e23e71a1cca9ad3ffc1b14b3df8edce9d9e3edcfe81065/sqlite_backup-0.1.8.tar.gz", hash = "sha256:febd6249b9c137a2a4c0fb1ee024a1d0e6968590624cb0916ba068eb66179141", size = 14349, upload-time = "2026-01-14T20:52:46.985Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/96/f0/c180c80a3315a61db4c606e00d231a094462b7cf3156a6ef05296b4c4512/sqlite_backup-0.1.8-py3-none-any.whl", hash = "sha256:be3704b849c87c2925cec85299c28b911aa107e448be59b83e8e38eb2dff0d1b", size = 10825, upload-time = "2026-01-14T20:52:45.653Z" },
 ]
 
 [[package]]
