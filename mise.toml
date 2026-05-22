@@ -4,3 +4,5 @@ uv = "latest"
 
 [env]
 MY_CONFIG='config'
+
+_.file = { path = ".env", redact = true }
